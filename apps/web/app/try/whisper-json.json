@@ -1,0 +1,936 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 0.0,
+      "end": 10.8,
+      "text": " Chapter 2, Voice of the Beast I sleep with my eyes open.",
+      "tokens": [
+        50363, 7006, 362, 11, 15282, 286, 262, 10984, 314, 3993, 351, 616, 2951, 1280, 13, 50903
+      ],
+      "avg_logprob": -0.24435197664745922,
+      "compression_ratio": 1.346938775510204,
+      "no_speech_prob": 0.05243846774101257,
+      "words": null,
+      "temperature": 0.0
+    },
+    {
+      "id": 2,
+      "seek": 0,
+      "start": 10.8,
+      "end": 16.2,
+      "text": " My ears hear the smallest sound, and I wake.",
+      "tokens": [50903, 2011, 11368, 3285, 262, 18197, 2128, 11, 290, 314, 7765, 13, 51173],
+      "avg_logprob": -0.24435197664745922,
+      "compression_ratio": 1.346938775510204,
+      "no_speech_prob": 0.05243846774101257,
+      "words": null,
+      "temperature": 0.0
+    },
+    {
+      "id": 3,
+      "seek": 0,
+      "start": 16.2,
+      "end": 23.52,
+      "text": " If air moves softly over the hairs on my body, I will know that there is a living thing near",
+      "tokens": [
+        51173, 1002, 1633, 6100, 26625, 625, 262, 32908, 319, 616, 1767, 11, 314, 481, 760, 326,
+        612, 318, 257, 2877, 1517, 1474, 51539
+      ],
+      "avg_logprob": -0.24435197664745922,
+      "compression_ratio": 1.346938775510204,
+      "no_speech_prob": 0.05243846774101257,
+      "words": null,
+      "temperature": 0.0
+    },
+    {
+      "id": 4,
+      "seek": 0,
+      "start": 23.52,
+      "end": 26.92,
+      "text": " me.",
+      "tokens": [51539, 502, 13, 51709],
+      "avg_logprob": -0.24435197664745922,
+      "compression_ratio": 1.346938775510204,
+      "no_speech_prob": 0.05243846774101257,
+      "words": null,
+      "temperature": 0.0
+    },
+    {
+      "id": 5,
+      "seek": 2692,
+      "start": 26.92,
+      "end": 33.88,
+      "text": " Those of animals brought by the wind can reach me over hundreds of kilometers.",
+      "tokens": [
+        50363, 5845, 286, 4695, 3181, 416, 262, 2344, 460, 3151, 502, 625, 5179, 286, 18212, 13,
+        50711
+      ],
+      "avg_logprob": -0.18056117639773422,
+      "compression_ratio": 1.5238095238095237,
+      "no_speech_prob": 0.3090919852256775,
+      "words": null,
+      "temperature": 0.0
+    },
+    {
+      "id": 6,
+      "seek": 2692,
+      "start": 33.88,
+      "end": 37.6,
+      "text": " Are you afraid of the dark?",
+      "tokens": [50711, 4231, 345, 7787, 286, 262, 3223, 30, 50897],
+      "avg_logprob": -0.18056117639773422,
+      "compression_ratio": 1.5238095238095237,
+      "no_speech_prob": 0.3090919852256775,
+      "words": null,
+      "temperature": 0.0
+    },
+    {
+      "id": 7,
+      "seek": 2692,
+      "start": 37.6,
+      "end": 40.44,
+      "text": " You are right to be afraid.",
+      "tokens": [50897, 921, 389, 826, 284, 307, 7787, 13, 51039],
+      "avg_logprob": -0.18056117639773422,
+      "compression_ratio": 1.5238095238095237,
+      "no_speech_prob": 0.3090919852256775,
+      "words": null,
+      "temperature": 0.0
+    },
+    {
+      "id": 8,
+      "seek": 2692,
+      "start": 40.44,
+      "end": 44.68000000000001,
+      "text": " We live in the darkness, and there we do our work.",
+      "tokens": [51039, 775, 2107, 287, 262, 11854, 11, 290, 612, 356, 466, 674, 670, 13, 51251],
+      "avg_logprob": -0.18056117639773422,
+      "compression_ratio": 1.5238095238095237,
+      "no_speech_prob": 0.3090919852256775,
+      "words": null,
+      "temperature": 0.0
+    },
+    {
+      "id": 9,
+      "seek": 2692,
+      "start": 44.68000000000001,
+      "end": 50.96,
+      "text": " You can be sure that we want only what is bad, only what can hurt you.",
+      "tokens": [
+        51251, 921, 460, 307, 1654, 326, 356, 765, 691, 644, 318, 2089, 11, 691, 644, 460, 5938,
+        345, 13, 51565
+      ],
+      "avg_logprob": -0.18056117639773422,
+      "compression_ratio": 1.5238095238095237,
+      "no_speech_prob": 0.3090919852256775,
+      "words": null,
+      "temperature": 0.0
+    },
+    {
+      "id": 10,
+      "seek": 5096,
+      "start": 50.96,
+      "end": 55.4,
+      "text": " When you are feeling weak, we will know.",
+      "tokens": [50363, 1649, 345, 389, 4203, 4939, 11, 356, 481, 760, 13, 50585],
+      "avg_logprob": -0.15360130855911655,
+      "compression_ratio": 1.671875,
+      "no_speech_prob": 0.11305984854698181,
+      "words": null,
+      "temperature": 0.0
+    },
+    {
+      "id": 11,
+      "seek": 5096,
+      "start": 55.4,
+      "end": 59.88,
+      "text": " Then we will watch you while you sleep, waiting for the time when we can take you into our",
+      "tokens": [
+        50585, 3244, 356, 481, 2342, 345, 981, 345, 3993, 11, 4953, 329, 262, 640, 618, 356, 460,
+        1011, 345, 656, 674, 50809
+      ],
+      "avg_logprob": -0.15360130855911655,
+      "compression_ratio": 1.671875,
+      "no_speech_prob": 0.11305984854698181,
+      "words": null,
+      "temperature": 0.0
+    },
+    {
+      "id": 12,
+      "seek": 5096,
+      "start": 59.88,
+      "end": 62.4,
+      "text": " darkness.",
+      "tokens": [50809, 11854, 13, 50935],
+      "avg_logprob": -0.15360130855911655,
+      "compression_ratio": 1.671875,
+      "no_speech_prob": 0.11305984854698181,
+      "words": null,
+      "temperature": 0.0
+    },
+    {
+      "id": 13,
+      "seek": 5096,
+      "start": 62.4,
+      "end": 68.36,
+      "text": " In the night, we talk to you and call you to come to us.",
+      "tokens": [
+        50935, 554, 262, 1755, 11, 356, 1561, 284, 345, 290, 869, 345, 284, 1282, 284, 514, 13,
+        51233
+      ],
+      "avg_logprob": -0.15360130855911655,
+      "compression_ratio": 1.671875,
+      "no_speech_prob": 0.11305984854698181,
+      "words": null,
+      "temperature": 0.0
+    },
+    {
+      "id": 14,
+      "seek": 5096,
+      "start": 68.36,
+      "end": 72.84,
+      "text": " The knock on the door that wakes you in the night, that is one of us.",
+      "tokens": [
+        51233, 383, 10643, 319, 262, 3420, 326, 34267, 345, 287, 262, 1755, 11, 326, 318, 530, 286,
+        514, 13, 51457
+      ],
+      "avg_logprob": -0.15360130855911655,
+      "compression_ratio": 1.671875,
+      "no_speech_prob": 0.11305984854698181,
+      "words": null,
+      "temperature": 0.0
+    },
+    {
+      "id": 15,
+      "seek": 5096,
+      "start": 72.84,
+      "end": 76.56,
+      "text": " Come to invite you to a living death.",
+      "tokens": [51457, 7911, 284, 14037, 345, 284, 257, 2877, 1918, 13, 51643],
+      "avg_logprob": -0.15360130855911655,
+      "compression_ratio": 1.671875,
+      "no_speech_prob": 0.11305984854698181,
+      "words": null,
+      "temperature": 0.0
+    },
+    {
+      "id": 16,
+      "seek": 5096,
+      "start": 76.56,
+      "end": 79.44,
+      "text": " Do not listen.",
+      "tokens": [51643, 2141, 407, 6004, 13, 51787],
+      "avg_logprob": -0.15360130855911655,
+      "compression_ratio": 1.671875,
+      "no_speech_prob": 0.11305984854698181,
+      "words": null,
+      "temperature": 0.0
+    },
+    {
+      "id": 17,
+      "seek": 7944,
+      "start": 79.44,
+      "end": 85.64,
+      "text": " Use your ears if you want to escape with your life.",
+      "tokens": [50363, 5765, 534, 11368, 611, 345, 765, 284, 6654, 351, 534, 1204, 13, 50673],
+      "avg_logprob": -0.13614550108710924,
+      "compression_ratio": 1.4846625766871167,
+      "no_speech_prob": 0.20089304447174072,
+      "words": null,
+      "temperature": 0.0
+    },
+    {
+      "id": 18,
+      "seek": 7944,
+      "start": 85.64,
+      "end": 88.94,
+      "text": " We have always been here.",
+      "tokens": [50673, 775, 423, 1464, 587, 994, 13, 50838],
+      "avg_logprob": -0.13614550108710924,
+      "compression_ratio": 1.4846625766871167,
+      "no_speech_prob": 0.20089304447174072,
+      "words": null,
+      "temperature": 0.0
+    },
+    {
+      "id": 19,
+      "seek": 7944,
+      "start": 88.94,
+      "end": 94.08,
+      "text": " We have been here from the start of time.",
+      "tokens": [50838, 775, 423, 587, 994, 422, 262, 923, 286, 640, 13, 51095],
+      "avg_logprob": -0.13614550108710924,
+      "compression_ratio": 1.4846625766871167,
+      "no_speech_prob": 0.20089304447174072,
+      "words": null,
+      "temperature": 0.0
+    },
+    {
+      "id": 20,
+      "seek": 7944,
+      "start": 94.08,
+      "end": 100.0,
+      "text": " Many thousands of years ago, people ate with the gods.",
+      "tokens": [51095, 4650, 4138, 286, 812, 2084, 11, 661, 15063, 351, 262, 11858, 13, 51391],
+      "avg_logprob": -0.13614550108710924,
+      "compression_ratio": 1.4846625766871167,
+      "no_speech_prob": 0.20089304447174072,
+      "words": null,
+      "temperature": 0.0
+    },
+    {
+      "id": 21,
+      "seek": 7944,
+      "start": 100.0,
+      "end": 107.47999999999999,
+      "text": " At that time, in Arcadia, in Greece, there was a man called Lekion.",
+      "tokens": [
+        51391, 1629, 326, 640, 11, 287, 10173, 29523, 11, 287, 10315, 11, 612, 373, 257, 582, 1444,
+        406, 988, 295, 13, 51765
+      ],
+      "avg_logprob": -0.13614550108710924,
+      "compression_ratio": 1.4846625766871167,
+      "no_speech_prob": 0.20089304447174072,
+      "words": null,
+      "temperature": 0.0
+    },
+    {
+      "id": 22,
+      "seek": 10748,
+      "start": 107.52000000000001,
+      "end": 112.68,
+      "text": " In Greek stories, Lekion was the son of the first man on earth.",
+      "tokens": [
+        50365, 554, 8312, 3923, 11, 406, 988, 295, 373, 262, 3367, 286, 262, 717, 582, 319, 4534,
+        13, 50623
+      ],
+      "avg_logprob": -0.15183914303779603,
+      "compression_ratio": 1.5614973262032086,
+      "no_speech_prob": 0.05527874082326889,
+      "words": null,
+      "temperature": 0.0
+    },
+    {
+      "id": 23,
+      "seek": 10748,
+      "start": 112.68,
+      "end": 118.52000000000001,
+      "text": " He was the king of the people, who lived on the hills and in the woods of Arcadia.",
+      "tokens": [
+        50623, 679, 373, 262, 5822, 286, 262, 661, 11, 508, 5615, 319, 262, 18639, 290, 287, 262,
+        16479, 286, 10173, 29523, 13, 50915
+      ],
+      "avg_logprob": -0.15183914303779603,
+      "compression_ratio": 1.5614973262032086,
+      "no_speech_prob": 0.05527874082326889,
+      "words": null,
+      "temperature": 0.0
+    },
+    {
+      "id": 24,
+      "seek": 10748,
+      "start": 118.52000000000001,
+      "end": 124.72,
+      "text": " But Lekion was a bad man, and one day the god Zeus heard about it.",
+      "tokens": [
+        50915, 887, 406, 988, 295, 373, 257, 2089, 582, 11, 290, 530, 1110, 262, 5770, 20620, 2982,
+        546, 340, 13, 51225
+      ],
+      "avg_logprob": -0.15183914303779603,
+      "compression_ratio": 1.5614973262032086,
+      "no_speech_prob": 0.05527874082326889,
+      "words": null,
+      "temperature": 0.0
+    },
+    {
+      "id": 25,
+      "seek": 10748,
+      "start": 124.72,
+      "end": 127.56,
+      "text": " So he paid a surprise visit.",
+      "tokens": [51225, 1406, 339, 3432, 257, 5975, 3187, 13, 51367],
+      "avg_logprob": -0.15183914303779603,
+      "compression_ratio": 1.5614973262032086,
+      "no_speech_prob": 0.05527874082326889,
+      "words": null,
+      "temperature": 0.0
+    },
+    {
+      "id": 26,
+      "seek": 10748,
+      "start": 127.56,
+      "end": 133.08,
+      "text": " Lekion killed a child and gave it to Zeus to eat.",
+      "tokens": [
+        51367, 406, 988, 295, 2923, 257, 1200, 290, 2921, 340, 284, 20620, 284, 4483, 13, 51643
+      ],
+      "avg_logprob": -0.15183914303779603,
+      "compression_ratio": 1.5614973262032086,
+      "no_speech_prob": 0.05527874082326889,
+      "words": null,
+      "temperature": 0.0
+    },
+    {
+      "id": 27,
+      "seek": 13308,
+      "start": 133.08,
+      "end": 138.32000000000002,
+      "text": " Zeus was so angry that he turned Lekion into a wolf.",
+      "tokens": [
+        50363, 20620, 373, 523, 7954, 326, 339, 2900, 406, 988, 295, 656, 257, 17481, 13, 50625
+      ],
+      "avg_logprob": -0.1341918957086257,
+      "compression_ratio": 1.5112359550561798,
+      "no_speech_prob": 0.01524834893643856,
+      "words": null,
+      "temperature": 0.0
+    },
+    {
+      "id": 28,
+      "seek": 13308,
+      "start": 138.32000000000002,
+      "end": 143.88000000000002,
+      "text": " Lekion had to leave his people and live in the woods by himself.",
+      "tokens": [
+        50625, 406, 988, 295, 550, 284, 2666, 465, 661, 290, 2107, 287, 262, 16479, 416, 2241, 13,
+        50903
+      ],
+      "avg_logprob": -0.1341918957086257,
+      "compression_ratio": 1.5112359550561798,
+      "no_speech_prob": 0.01524834893643856,
+      "words": null,
+      "temperature": 0.0
+    },
+    {
+      "id": 29,
+      "seek": 13308,
+      "start": 143.88000000000002,
+      "end": 148.92000000000002,
+      "text": " He was half man and half wolf.",
+      "tokens": [50903, 679, 373, 2063, 582, 290, 2063, 17481, 13, 51155],
+      "avg_logprob": -0.1341918957086257,
+      "compression_ratio": 1.5112359550561798,
+      "no_speech_prob": 0.01524834893643856,
+      "words": null,
+      "temperature": 0.0
+    },
+    {
+      "id": 30,
+      "seek": 13308,
+      "start": 148.92000000000002,
+      "end": 156.32000000000002,
+      "text": " The sons of Lekion, my brothers and I, have been on the earth all this time.",
+      "tokens": [
+        51155, 383, 11989, 286, 406, 988, 295, 11, 616, 9397, 290, 314, 11, 423, 587, 319, 262,
+        4534, 477, 428, 640, 13, 51525
+      ],
+      "avg_logprob": -0.1341918957086257,
+      "compression_ratio": 1.5112359550561798,
+      "no_speech_prob": 0.01524834893643856,
+      "words": null,
+      "temperature": 0.0
+    },
+    {
+      "id": 31,
+      "seek": 13308,
+      "start": 156.32000000000002,
+      "end": 160.52,
+      "text": " But we left Arcadia and traveled the world.",
+      "tokens": [51525, 887, 356, 1364, 10173, 29523, 290, 14113, 262, 995, 13, 51735],
+      "avg_logprob": -0.1341918957086257,
+      "compression_ratio": 1.5112359550561798,
+      "no_speech_prob": 0.01524834893643856,
+      "words": null,
+      "temperature": 0.0
+    },
+    {
+      "id": 32,
+      "seek": 16052,
+      "start": 160.52,
+      "end": 163.16,
+      "text": " Each one of us went alone.",
+      "tokens": [50363, 5501, 530, 286, 514, 1816, 3436, 13, 50495],
+      "avg_logprob": -0.12290727019309998,
+      "compression_ratio": 1.4919786096256684,
+      "no_speech_prob": 0.1941925287246704,
+      "words": null,
+      "temperature": 0.0
+    },
+    {
+      "id": 33,
+      "seek": 16052,
+      "start": 163.16,
+      "end": 167.24,
+      "text": " We lived in hiding in many different places.",
+      "tokens": [50495, 775, 5615, 287, 11816, 287, 867, 1180, 4113, 13, 50699],
+      "avg_logprob": -0.12290727019309998,
+      "compression_ratio": 1.4919786096256684,
+      "no_speech_prob": 0.1941925287246704,
+      "words": null,
+      "temperature": 0.0
+    },
+    {
+      "id": 34,
+      "seek": 16052,
+      "start": 167.24,
+      "end": 172.88,
+      "text": " Sometimes we showed ourselves to people, but they were terribly afraid of us.",
+      "tokens": [
+        50699, 8975, 356, 3751, 6731, 284, 661, 11, 475, 484, 547, 22121, 7787, 286, 514, 13, 50981
+      ],
+      "avg_logprob": -0.12290727019309998,
+      "compression_ratio": 1.4919786096256684,
+      "no_speech_prob": 0.1941925287246704,
+      "words": null,
+      "temperature": 0.0
+    },
+    {
+      "id": 35,
+      "seek": 16052,
+      "start": 172.88,
+      "end": 178.28,
+      "text": " They used guns and shot us with silver bullets.",
+      "tokens": [50981, 1119, 973, 6541, 290, 2823, 514, 351, 8465, 16043, 13, 51251],
+      "avg_logprob": -0.12290727019309998,
+      "compression_ratio": 1.4919786096256684,
+      "no_speech_prob": 0.1941925287246704,
+      "words": null,
+      "temperature": 0.0
+    },
+    {
+      "id": 36,
+      "seek": 16052,
+      "start": 178.28,
+      "end": 184.56,
+      "text": " They made big fires and burnt us alive and cut off our heads.",
+      "tokens": [
+        51251, 1119, 925, 1263, 12252, 290, 22999, 514, 6776, 290, 2005, 572, 674, 6665, 13, 51565
+      ],
+      "avg_logprob": -0.12290727019309998,
+      "compression_ratio": 1.4919786096256684,
+      "no_speech_prob": 0.1941925287246704,
+      "words": null,
+      "temperature": 0.0
+    },
+    {
+      "id": 37,
+      "seek": 16052,
+      "start": 184.56,
+      "end": 186.92000000000002,
+      "text": " But we did not die.",
+      "tokens": [51565, 887, 356, 750, 407, 4656, 13, 51683],
+      "avg_logprob": -0.12290727019309998,
+      "compression_ratio": 1.4919786096256684,
+      "no_speech_prob": 0.1941925287246704,
+      "words": null,
+      "temperature": 0.0
+    },
+    {
+      "id": 38,
+      "seek": 18692,
+      "start": 186.92000000000002,
+      "end": 192.68,
+      "text": " We just changed into the undead.",
+      "tokens": [50363, 775, 655, 3421, 656, 262, 26805, 13, 50651],
+      "avg_logprob": -0.12059040556225596,
+      "compression_ratio": 1.5161290322580645,
+      "no_speech_prob": 0.03853293135762215,
+      "words": null,
+      "temperature": 0.0
+    },
+    {
+      "id": 39,
+      "seek": 18692,
+      "start": 192.68,
+      "end": 196.88000000000002,
+      "text": " We move around the earth in many forms.",
+      "tokens": [50651, 775, 1445, 1088, 262, 4534, 287, 867, 5107, 13, 50861],
+      "avg_logprob": -0.12059040556225596,
+      "compression_ratio": 1.5161290322580645,
+      "no_speech_prob": 0.03853293135762215,
+      "words": null,
+      "temperature": 0.0
+    },
+    {
+      "id": 40,
+      "seek": 18692,
+      "start": 196.88000000000002,
+      "end": 201.36,
+      "text": " You do not see us, but we are among you.",
+      "tokens": [50861, 921, 466, 407, 766, 514, 11, 475, 356, 389, 1871, 345, 13, 51085],
+      "avg_logprob": -0.12059040556225596,
+      "compression_ratio": 1.5161290322580645,
+      "no_speech_prob": 0.03853293135762215,
+      "words": null,
+      "temperature": 0.0
+    },
+    {
+      "id": 41,
+      "seek": 18692,
+      "start": 201.36,
+      "end": 206.56,
+      "text": " In all parts of the world, from the east to the west, from the north to the south,",
+      "tokens": [
+        51085, 554, 477, 3354, 286, 262, 995, 11, 422, 262, 7627, 284, 262, 7421, 11, 422, 262,
+        5093, 284, 262, 5366, 11, 51345
+      ],
+      "avg_logprob": -0.12059040556225596,
+      "compression_ratio": 1.5161290322580645,
+      "no_speech_prob": 0.03853293135762215,
+      "words": null,
+      "temperature": 0.0
+    },
+    {
+      "id": 42,
+      "seek": 18692,
+      "start": 206.56,
+      "end": 214.4,
+      "text": " in Venezuela, France, Mexico and Florida, from the Caucasus to the Alps, from Georgia",
+      "tokens": [
+        51345, 287, 16666, 11, 4881, 11, 5828, 290, 4744, 11, 422, 262, 47990, 284, 262, 46312, 11,
+        422, 7859, 51737
+      ],
+      "avg_logprob": -0.12059040556225596,
+      "compression_ratio": 1.5161290322580645,
+      "no_speech_prob": 0.03853293135762215,
+      "words": null,
+      "temperature": 0.0
+    },
+    {
+      "id": 43,
+      "seek": 21440,
+      "start": 214.4,
+      "end": 221.8,
+      "text": " to Greece, from the icy fields of Russia to the green hills of England.",
+      "tokens": [
+        50363, 284, 10315, 11, 422, 262, 30284, 7032, 286, 3284, 284, 262, 4077, 18639, 286, 4492,
+        13, 50733
+      ],
+      "avg_logprob": -0.11533510806255562,
+      "compression_ratio": 1.6108374384236452,
+      "no_speech_prob": 0.019830739125609398,
+      "words": null,
+      "temperature": 0.0
+    },
+    {
+      "id": 44,
+      "seek": 21440,
+      "start": 221.8,
+      "end": 225.04000000000002,
+      "text": " You can hear our cries if you listen hard.",
+      "tokens": [50733, 921, 460, 3285, 674, 24691, 611, 345, 6004, 1327, 13, 50895],
+      "avg_logprob": -0.11533510806255562,
+      "compression_ratio": 1.6108374384236452,
+      "no_speech_prob": 0.019830739125609398,
+      "words": null,
+      "temperature": 0.0
+    },
+    {
+      "id": 45,
+      "seek": 21440,
+      "start": 225.04000000000002,
+      "end": 229.52,
+      "text": " They are carried on the hot winds from the south and across the white mountains of the",
+      "tokens": [
+        50895, 1119, 389, 5281, 319, 262, 3024, 13520, 422, 262, 5366, 290, 1973, 262, 2330, 12269,
+        286, 262, 51119
+      ],
+      "avg_logprob": -0.11533510806255562,
+      "compression_ratio": 1.6108374384236452,
+      "no_speech_prob": 0.019830739125609398,
+      "words": null,
+      "temperature": 0.0
+    },
+    {
+      "id": 46,
+      "seek": 21440,
+      "start": 229.52,
+      "end": 230.52,
+      "text": " north.",
+      "tokens": [51119, 5093, 13, 51169],
+      "avg_logprob": -0.11533510806255562,
+      "compression_ratio": 1.6108374384236452,
+      "no_speech_prob": 0.019830739125609398,
+      "words": null,
+      "temperature": 0.0
+    },
+    {
+      "id": 47,
+      "seek": 21440,
+      "start": 230.52,
+      "end": 236.4,
+      "text": " There is nothing you can do to escape from us.",
+      "tokens": [51169, 1318, 318, 2147, 345, 460, 466, 284, 6654, 422, 514, 13, 51463],
+      "avg_logprob": -0.11533510806255562,
+      "compression_ratio": 1.6108374384236452,
+      "no_speech_prob": 0.019830739125609398,
+      "words": null,
+      "temperature": 0.0
+    },
+    {
+      "id": 48,
+      "seek": 21440,
+      "start": 236.4,
+      "end": 242.84,
+      "text": " You may think you can kill us with your silver bullets, but you cannot.",
+      "tokens": [
+        51463, 921, 743, 892, 345, 460, 1494, 514, 351, 534, 8465, 16043, 11, 475, 345, 2314, 13,
+        51785
+      ],
+      "avg_logprob": -0.11533510806255562,
+      "compression_ratio": 1.6108374384236452,
+      "no_speech_prob": 0.019830739125609398,
+      "words": null,
+      "temperature": 0.0
+    },
+    {
+      "id": 49,
+      "seek": 24284,
+      "start": 242.84,
+      "end": 248.96,
+      "text": " We move from one body to another, from one place to another.",
+      "tokens": [
+        50363, 775, 1445, 422, 530, 1767, 284, 1194, 11, 422, 530, 1295, 284, 1194, 13, 50669
+      ],
+      "avg_logprob": -0.16067209105560745,
+      "compression_ratio": 1.464968152866242,
+      "no_speech_prob": 0.08613327890634537,
+      "words": null,
+      "temperature": 0.0
+    },
+    {
+      "id": 50,
+      "seek": 24284,
+      "start": 248.96,
+      "end": 254.92000000000002,
+      "text": " We need blood and dead meat, and we are always hungry.",
+      "tokens": [50669, 775, 761, 2910, 290, 2636, 6174, 11, 290, 356, 389, 1464, 14720, 13, 50967],
+      "avg_logprob": -0.16067209105560745,
+      "compression_ratio": 1.464968152866242,
+      "no_speech_prob": 0.08613327890634537,
+      "words": null,
+      "temperature": 0.0
+    },
+    {
+      "id": 51,
+      "seek": 24284,
+      "start": 254.92000000000002,
+      "end": 257.36,
+      "text": " We will kill anything that lives.",
+      "tokens": [50967, 775, 481, 1494, 1997, 326, 3160, 13, 51089],
+      "avg_logprob": -0.16067209105560745,
+      "compression_ratio": 1.464968152866242,
+      "no_speech_prob": 0.08613327890634537,
+      "words": null,
+      "temperature": 0.0
+    },
+    {
+      "id": 52,
+      "seek": 24284,
+      "start": 257.36,
+      "end": 267.54,
+      "text": " Babies, cows, children, sheep, goats, chickens, men, women.",
+      "tokens": [
+        51089, 12400, 444, 11, 22575, 11, 1751, 11, 15900, 11, 35199, 11, 25972, 11, 1450, 11, 1466,
+        13, 51598
+      ],
+      "avg_logprob": -0.16067209105560745,
+      "compression_ratio": 1.464968152866242,
+      "no_speech_prob": 0.08613327890634537,
+      "words": null,
+      "temperature": 0.0
+    },
+    {
+      "id": 53,
+      "seek": 24284,
+      "start": 267.54,
+      "end": 269.16,
+      "text": " How can you know us?",
+      "tokens": [51598, 1374, 460, 345, 760, 514, 30, 51679],
+      "avg_logprob": -0.16067209105560745,
+      "compression_ratio": 1.464968152866242,
+      "no_speech_prob": 0.08613327890634537,
+      "words": null,
+      "temperature": 0.0
+    },
+    {
+      "id": 54,
+      "seek": 26916,
+      "start": 270.16,
+      "end": 273.16,
+      "text": " Well, what do you think you will see?",
+      "tokens": [50413, 3894, 11, 644, 466, 345, 892, 345, 481, 766, 30, 50563],
+      "avg_logprob": -0.19384739234259254,
+      "compression_ratio": 1.5459770114942528,
+      "no_speech_prob": 0.0679323598742485,
+      "words": null,
+      "temperature": 0.0
+    },
+    {
+      "id": 55,
+      "seek": 26916,
+      "start": 273.16,
+      "end": 282.16,
+      "text": " Sometimes, for example, I am an animal of the night, like a bat or a wolf or an owl",
+      "tokens": [
+        50563, 8975, 11, 329, 1672, 11, 314, 716, 281, 5044, 286, 262, 1755, 11, 588, 257, 7365,
+        393, 257, 17481, 393, 281, 39610, 51013
+      ],
+      "avg_logprob": -0.19384739234259254,
+      "compression_ratio": 1.5459770114942528,
+      "no_speech_prob": 0.0679323598742485,
+      "words": null,
+      "temperature": 0.0
+    },
+    {
+      "id": 56,
+      "seek": 26916,
+      "start": 282.16,
+      "end": 288.16,
+      "text": " or a wild black dog, like the dog that sits at the entrance to the underworld.",
+      "tokens": [
+        51013, 393, 257, 4295, 2042, 3290, 11, 588, 262, 3290, 326, 10718, 379, 262, 10384, 284,
+        262, 42494, 13, 51313
+      ],
+      "avg_logprob": -0.19384739234259254,
+      "compression_ratio": 1.5459770114942528,
+      "no_speech_prob": 0.0679323598742485,
+      "words": null,
+      "temperature": 0.0
+    },
+    {
+      "id": 57,
+      "seek": 26916,
+      "start": 288.16,
+      "end": 294.16,
+      "text": " Sometimes, I am the ghost that lies down next to you when you sleep.",
+      "tokens": [
+        51313, 8975, 11, 314, 716, 262, 10905, 326, 7363, 866, 1306, 284, 345, 618, 345, 3993, 13,
+        51613
+      ],
+      "avg_logprob": -0.19384739234259254,
+      "compression_ratio": 1.5459770114942528,
+      "no_speech_prob": 0.0679323598742485,
+      "words": null,
+      "temperature": 0.0
+    },
+    {
+      "id": 58,
+      "seek": 29416,
+      "start": 295.16,
+      "end": 303.16,
+      "text": " Or I am a beautiful young man or woman whom you want more than anything else in the world.",
+      "tokens": [
+        50413, 1471, 314, 716, 257, 4950, 1862, 582, 393, 2415, 4150, 345, 765, 517, 621, 1997,
+        2073, 287, 262, 995, 13, 50813
+      ],
+      "avg_logprob": -0.09345718822147273,
+      "compression_ratio": 1.6519337016574585,
+      "no_speech_prob": 0.035217225551605225,
+      "words": null,
+      "temperature": 0.0
+    },
+    {
+      "id": 59,
+      "seek": 29416,
+      "start": 303.16,
+      "end": 307.16,
+      "text": " I am all of these things, and I am none of them.",
+      "tokens": [
+        50813, 314, 716, 477, 286, 777, 1243, 11, 290, 314, 716, 4844, 286, 606, 13, 51013
+      ],
+      "avg_logprob": -0.09345718822147273,
+      "compression_ratio": 1.6519337016574585,
+      "no_speech_prob": 0.035217225551605225,
+      "words": null,
+      "temperature": 0.0
+    },
+    {
+      "id": 60,
+      "seek": 29416,
+      "start": 307.16,
+      "end": 313.16,
+      "text": " I move between your world and mine as easily as a fish through water.",
+      "tokens": [
+        51013, 314, 1445, 1022, 534, 995, 290, 6164, 355, 3538, 355, 257, 5916, 832, 1660, 13, 51313
+      ],
+      "avg_logprob": -0.09345718822147273,
+      "compression_ratio": 1.6519337016574585,
+      "no_speech_prob": 0.035217225551605225,
+      "words": null,
+      "temperature": 0.0
+    },
+    {
+      "id": 61,
+      "seek": 29416,
+      "start": 313.16,
+      "end": 317.16,
+      "text": " You cannot understand how easily.",
+      "tokens": [51313, 921, 2314, 1833, 703, 3538, 13, 51513],
+      "avg_logprob": -0.09345718822147273,
+      "compression_ratio": 1.6519337016574585,
+      "no_speech_prob": 0.035217225551605225,
+      "words": null,
+      "temperature": 0.0
+    },
+    {
+      "id": 62,
+      "seek": 29416,
+      "start": 317.16,
+      "end": 321.16,
+      "text": " You may see something moving in the corner of your eye.",
+      "tokens": [51513, 921, 743, 766, 1223, 3867, 287, 262, 5228, 286, 534, 4151, 13, 51713],
+      "avg_logprob": -0.09345718822147273,
+      "compression_ratio": 1.6519337016574585,
+      "no_speech_prob": 0.035217225551605225,
+      "words": null,
+      "temperature": 0.0
+    },
+    {
+      "id": 63,
+      "seek": 32116,
+      "start": 321.16,
+      "end": 328.16,
+      "text": " If you turn to look, there will be nothing there, just a leaf blowing in the wind, you think.",
+      "tokens": [
+        50363, 1002, 345, 1210, 284, 804, 11, 612, 481, 307, 2147, 612, 11, 655, 257, 12835, 19280,
+        287, 262, 2344, 11, 345, 892, 13, 50713
+      ],
+      "avg_logprob": -0.08271165111142656,
+      "compression_ratio": 1.393162393162393,
+      "no_speech_prob": 0.008694363757967949,
+      "words": null,
+      "temperature": 0.0
+    },
+    {
+      "id": 64,
+      "seek": 32116,
+      "start": 328.16,
+      "end": 333.16,
+      "text": " But I am following in the darkness behind you.",
+      "tokens": [50713, 887, 314, 716, 1708, 287, 262, 11854, 2157, 345, 13, 50963],
+      "avg_logprob": -0.08271165111142656,
+      "compression_ratio": 1.393162393162393,
+      "no_speech_prob": 0.008694363757967949,
+      "words": null,
+      "temperature": 0.0
+    },
+    {
+      "id": 65,
+      "seek": 32116,
+      "start": 333.16,
+      "end": 336.16,
+      "text": " I am your worst dream.",
+      "tokens": [50963, 314, 716, 534, 5290, 4320, 13, 51113],
+      "avg_logprob": -0.08271165111142656,
+      "compression_ratio": 1.393162393162393,
+      "no_speech_prob": 0.008694363757967949,
+      "words": null,
+      "temperature": 0.0
+    }
+  ],
+  "text": " Chapter 2, Voice of the Beast I sleep with my eyes open. My ears hear the smallest sound, and I wake. If air moves softly over the hairs on my body, I will know that there is a living thing near me. Those of animals brought by the wind can reach me over hundreds of kilometers. Are you afraid of the dark? You are right to be afraid. We live in the darkness, and there we do our work. You can be sure that we want only what is bad, only what can hurt you. When you are feeling weak, we will know. Then we will watch you while you sleep, waiting for the time when we can take you into our darkness. In the night, we talk to you and call you to come to us. The knock on the door that wakes you in the night, that is one of us. Come to invite you to a living death. Do not listen. Use your ears if you want to escape with your life. We have always been here. We have been here from the start of time. Many thousands of years ago, people ate with the gods. At that time, in Arcadia, in Greece, there was a man called Lekion. In Greek stories, Lekion was the son of the first man on earth. He was the king of the people, who lived on the hills and in the woods of Arcadia. But Lekion was a bad man, and one day the god Zeus heard about it. So he paid a surprise visit. Lekion killed a child and gave it to Zeus to eat. Zeus was so angry that he turned Lekion into a wolf. Lekion had to leave his people and live in the woods by himself. He was half man and half wolf. The sons of Lekion, my brothers and I, have been on the earth all this time. But we left Arcadia and traveled the world. Each one of us went alone. We lived in hiding in many different places. Sometimes we showed ourselves to people, but they were terribly afraid of us. They used guns and shot us with silver bullets. They made big fires and burnt us alive and cut off our heads. But we did not die. We just changed into the undead. We move around the earth in many forms. You do not see us, but we are among you. In all parts of the world, from the east to the west, from the north to the south, in Venezuela, France, Mexico and Florida, from the Caucasus to the Alps, from Georgia to Greece, from the icy fields of Russia to the green hills of England. You can hear our cries if you listen hard. They are carried on the hot winds from the south and across the white mountains of the north. There is nothing you can do to escape from us. You may think you can kill us with your silver bullets, but you cannot. We move from one body to another, from one place to another. We need blood and dead meat, and we are always hungry. We will kill anything that lives. Babies, cows, children, sheep, goats, chickens, men, women. How can you know us? Well, what do you think you will see? Sometimes, for example, I am an animal of the night, like a bat or a wolf or an owl or a wild black dog, like the dog that sits at the entrance to the underworld. Sometimes, I am the ghost that lies down next to you when you sleep. Or I am a beautiful young man or woman whom you want more than anything else in the world. I am all of these things, and I am none of them. I move between your world and mine as easily as a fish through water. You cannot understand how easily. You may see something moving in the corner of your eye. If you turn to look, there will be nothing there, just a leaf blowing in the wind, you think. But I am following in the darkness behind you. I am your worst dream."
+}

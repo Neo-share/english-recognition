@@ -1,0 +1,43 @@
+---
+description: apps/api 与 apps/worker 的编写规范
+globs:
+  - "apps/api/**"
+  - "apps/worker/**"
+alwaysApply: false
+---
+
+# 后端规范（Fastify + tRPC + Prisma + BullMQ）
+
+## 必须
+
+- 业务接口一律通过 tRPC 暴露；禁止在 Fastify 上新增业务 REST 路由（只允许 `/healthz`、`/upload`、`/trpc/*` 等基础设施路由）
+- 每个业务领域按 `apps/api/src/modules/<name>/` 组织：
+  - `<name>.router.ts` — tRPC router
+  - `<name>.service.ts` — 纯业务逻辑（入参出参都是类型，不含 HTTP 概念）
+  - `<name>.schema.ts` — 仅对 `packages/shared/schemas/<name>` 做 re-export，禁止重复声明
+- `ctx` 里注入 `prisma`、`queues`、`user`；procedure 通过 `ctx.*` 访问依赖，不要在文件顶层直接 `import { prisma }`
+- 鉴权：需登录的接口使用 `protectedProcedure`；`ctx.user` 为 `null` 时由中间件抛 `TRPCError({ code: 'UNAUTHORIZED' })`
+- 输入参数必须 `input(XxxSchema)`；响应类型由返回值自然推导，不显式加 `.output(...)` 除非需要裁剪
+- 所有可预期错误抛 `TRPCError`；非预期错误让 `setErrorHandler` 接管
+
+## 禁止
+
+- `new PrismaClient()`（统一用 `@repo/db`）
+- `console.log`（使用 `request.log` 或 worker 内的 pino logger）
+- 直接读 `process.env`（统一走 `config/env.ts`）
+- 在 router 文件里访问外部资源（HTTP/Redis/OSS）；必须放 service
+
+## 示例
+
+```ts
+// apps/api/src/modules/speech/speech.router.ts
+import { TranscribeTaskCreateSchema } from '@repo/shared/schemas/speech'
+import { protectedProcedure, router } from '../../trpc/trpc'
+import * as speechService from './speech.service'
+
+export const speechRouter = router({
+  createTask: protectedProcedure
+    .input(TranscribeTaskCreateSchema)
+    .mutation(({ ctx, input }) => speechService.createTask(ctx, input)),
+})
+```

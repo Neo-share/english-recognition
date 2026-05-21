@@ -1,0 +1,6 @@
+process.env.NODE_ENV = 'test'
+process.env.AUTH_SECRET ??= 'test-secret-test-secret-test-secret'
+process.env.AUTH_URL ??= 'http://localhost:3000'
+process.env.DATABASE_URL ??= 'postgresql://app:app@localhost:5432/speech_test?schema=public'
+process.env.REDIS_URL ??= 'redis://localhost:6379/1'
+process.env.ASR_PROVIDER ??= 'mock'

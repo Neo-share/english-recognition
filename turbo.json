@@ -1,0 +1,50 @@
+{
+  "$schema": "https://turbo.build/schema.json",
+  "ui": "tui",
+  "globalEnv": [
+    "NODE_ENV",
+    "DATABASE_URL",
+    "REDIS_URL",
+    "AUTH_SECRET",
+    "AUTH_URL",
+    "ASR_PROVIDER",
+    "ALIYUN_ACCESS_KEY_ID",
+    "ALIYUN_ACCESS_KEY_SECRET",
+    "ALIYUN_NLS_APP_KEY",
+    "ALIYUN_NLS_REGION",
+    "WHISPER_ASR_URL",
+    "LOCAL_UPLOADS_DIR",
+    "OSS_ENDPOINT",
+    "OSS_BUCKET",
+    "OSS_ACCESS_KEY_ID",
+    "OSS_ACCESS_KEY_SECRET",
+    "OSS_PUBLIC_URL",
+    "PORT",
+    "API_PORT",
+    "API_INTERNAL_URL",
+    "API_PUBLIC_URL",
+    "NEXT_PUBLIC_API_BASE_URL",
+    "ADMIN_PORT"
+  ],
+  "tasks": {
+    "build": {
+      "dependsOn": ["^build"],
+      "outputs": [".next/**", "!.next/cache/**", "dist/**"]
+    },
+    "dev": {
+      "cache": false,
+      "persistent": true,
+      "dependsOn": ["^build"]
+    },
+    "lint": {},
+    "typecheck": {
+      "dependsOn": ["^build"]
+    },
+    "test": {
+      "dependsOn": ["^build"]
+    },
+    "clean": {
+      "cache": false
+    }
+  }
+}

@@ -1,0 +1,44 @@
+---
+description: apps/web 前端规范
+globs:
+  - "apps/web/**"
+alwaysApply: false
+---
+
+# 前端规范（Next.js 15 + Auth.js + tRPC）
+
+## 必须
+
+- 调后端只走 `@/lib/trpc`：Client Component 用 `trpc` (react-query hooks)，Server Component/Action 用 `api`（server caller）
+- 表单校验复用 `@repo/shared/schemas` 的 Zod schema（`@hookform/resolvers/zod`）
+- 业务状态（服务器数据）用 TanStack Query；UI 状态用 `useState/useReducer` 或 Zustand（如果引入）
+- 受保护路由在 Server Component 里调 `auth()` 校验 session，不要把鉴权逻辑散落到多处
+- **UI 默认 shadcn/ui**：交互件优先 `@/components/ui/*`（shadcn）；仓库尚无对应 primitive 时，在 `apps/web` 下用 `pnpm dlx shadcn@latest add <name>` 添加后再用，勿在业务文件内长期手写「伪组件级」样式替代。
+- 样式：Tailwind 为主；与 shadcn 变量/主题保持一致。
+- **模态与确认**：默认采用 **Radix UI**（如 `@radix-ui/react-alert-dialog`）；复用 `@/components/confirm-dialog`（视口居中），勿用 `window.confirm`。
+- 目录约定：
+  - `app/` — 路由
+  - `components/` — 业务复用组件
+  - `components/ui/` — shadcn/ui（官方 CLI 生成，勿与业务组件混放）
+  - `lib/` — 纯工具 / client 封装
+  - `hooks/` — 自定义 hooks
+
+## 错误与 Toast（`sonner` 等）
+
+- **把真实错误塞进 toast**：`description`（或整段 toast）应优先使用运行时信息——例如 `Error.message`、`DOMException` 的 `name` + `message`、`TRPCClientError`/`messageFromUnknown`、`<audio>` 的 `MediaError` 码与 `message`，而不是臆造的固定长文案。
+- **尽量少写死话术**：避免「请确认……或稍候……」这类占位的万能句占满屏幕；若需分类标题（如「无法开始播放」），正文仍应拼接/展示上述真实原因。仅在浏览器明确不给详情时再用极短 fallback（如 `messageFromUnknown(err, …)` 的兜底）。
+- **统一入口**：普通 `unknown` 错误用 `@/lib/error` 的 `messageFromUnknown` 转成可读字符串后再 toast；tRPC 业务错误可附带 `err.data` 等已有字段，勿重复造轮子。
+
+## 禁止
+
+- `fetch('/trpc/...')` 或 `axios` 直调 tRPC 接口
+- 在客户端组件里使用 Node-only API（fs/path/crypto）
+- 在 Server Component 里使用 `useState`、`useEffect`
+- 在组件里直接写 `z.object(...)` 复制后端 schema（复用 `@repo/shared`）
+- 用「裸 HTML + 任意 class」长期替代已有 **shadcn 同类组件**（如已有 `Button`/`Input`/`Card` 仍手写 `<button>`/`<input>` 堆叠交互样式且无例外说明）
+- `window.confirm` / `window.alert` / `window.prompt`（确认流须用 Radix + `@/components/confirm-dialog` 或同栈 Radix Dialog）
+
+## CSS 约束（项目级）
+
+- **允许**使用 `flex`（或 `inline-flex`）与 `gap-*`（Tailwind）组合控制主轴/交叉轴间距；与 `flex-wrap` 搭配时也可用 `gap` 统一控制换行后的行列间距。
+- 需要时仍可选用 `space-x-*` / `space-y-*` 或 margin；二者按可读性任选，无强制只用其一。

@@ -1,0 +1,38 @@
+---
+description: packages/* 共享代码规范
+globs:
+  - "packages/**"
+alwaysApply: false
+---
+
+# 共享包规范
+
+## packages/shared
+
+- 只放：Zod schemas、常量、纯类型工具
+- 禁止导入 Node.js 内置模块（fs、path、crypto 等），禁止导入 React
+- 所有 schema 命名 `XxxSchema`，对应类型 `XxxInput = z.infer<typeof XxxSchema>`、`XxxOutput = ...`
+- schema 文件按领域拆分：`schemas/user.ts`、`schemas/speech.ts`、`schemas/pagination.ts`
+
+## packages/db
+
+- Prisma 唯一入口
+- 导出单例 `prisma`（Node global 缓存，避免开发热重载产生多实例）
+- Schema 变更后必须：`pnpm db:migrate --name <desc>` + `pnpm db:generate`
+
+## packages/asr
+
+- 通过 `AsrProvider` 接口实现多家厂商；新增厂商时在 `providers/` 下新建文件 + 在 `index.ts` 注册
+- 默认通过 `env.ASR_PROVIDER` 选择实现；`mock` 必须始终可用（便于无网络 CI）
+
+## packages/trpc
+
+- **仅类型导出**，不能包含运行时代码
+- 只 re-export `apps/api` 的 `AppRouter` 类型
+
+## 命名
+
+- schema: `PascalCaseSchema`
+- 类型: `PascalCase`（通常以 `Input` / `Output` 结尾）
+- 常量: `UPPER_SNAKE_CASE`
+- 文件: kebab-case 或 camelCase，模块默认 camelCase
